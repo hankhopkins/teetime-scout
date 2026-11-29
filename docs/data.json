@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T05:30:49.167781-06:00",
- "generated_at_display": "Sunday, November 29 · 5:30 AM CST",
- "total_times": 1734,
+ "generated_at": "2026-11-29T08:01:46.038887-06:00",
+ "generated_at_display": "Sunday, November 29 · 8:01 AM CST",
+ "total_times": 1737,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -10,24 +10,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-11-29T07:30:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-11-29T07:40:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-11-29T07:50:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
     {
      "when": "2026-11-29T08:00:00-06:00",
      "spots": 4,
@@ -2144,7 +2126,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2721,6 +2702,42 @@
     },
     {
      "when": "2026-11-29T12:33:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T12:42:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T12:51:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T13:00:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T13:09:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T13:18:00-06:00",
+     "spots": 4,
+     "price": null,
+     "holes": null
+    },
+    {
+     "when": "2026-11-29T13:27:00-06:00",
      "spots": 4,
      "price": null,
      "holes": null
@@ -4240,7 +4257,7 @@
     },
     {
      "when": "2026-12-02T09:00:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": null
     },
