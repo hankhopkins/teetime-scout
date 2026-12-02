@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T06:57:34.945870-06:00",
- "generated_at_display": "Wednesday, December 2 · 6:57 AM CST",
- "total_times": 815,
+ "generated_at": "2026-12-02T09:35:30.985458-06:00",
+ "generated_at_display": "Wednesday, December 2 · 9:35 AM CST",
+ "total_times": 796,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -10,78 +10,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-12-02T07:40:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T07:50:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:00:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:10:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:20:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:30:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:40:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T08:50:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T09:00:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T09:10:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T09:20:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T09:30:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
     {
      "when": "2026-12-02T09:40:00-06:00",
      "spots": 4,
@@ -2108,7 +2036,7 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2129,6 +2057,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2165,7 +2094,7 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2185,12 +2114,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-12-03T11:30:00-06:00",
-     "spots": 4,
-     "price": 42.25,
-     "holes": 18
-    },
     {
      "when": "2026-12-04T10:40:00-06:00",
      "spots": 2,
@@ -2229,13 +2152,13 @@
     },
     {
      "when": "2026-12-05T11:20:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 46.84,
      "holes": 18
     },
     {
      "when": "2026-12-05T11:30:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 46.84,
      "holes": 18
     },
@@ -2248,12 +2171,6 @@
     {
      "when": "2026-12-05T11:50:00-06:00",
      "spots": 4,
-     "price": 46.84,
-     "holes": 18
-    },
-    {
-     "when": "2026-12-05T12:10:00-06:00",
-     "spots": 2,
      "price": 46.84,
      "holes": 18
     },
@@ -2439,7 +2356,7 @@
     },
     {
      "when": "2026-12-09T11:00:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 42.25,
      "holes": 18
     },
@@ -2525,7 +2442,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2536,7 +2452,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2567,6 +2482,12 @@
      "holes": null
     },
     {
+     "when": "2026-12-03T11:12:00-06:00",
+     "spots": 2,
+     "price": null,
+     "holes": null
+    },
+    {
      "when": "2026-12-03T11:48:00-06:00",
      "spots": 4,
      "price": null,
@@ -2574,13 +2495,13 @@
     },
     {
      "when": "2026-12-03T11:57:00-06:00",
-     "spots": 3,
+     "spots": 2,
      "price": null,
      "holes": null
     },
     {
      "when": "2026-12-03T12:06:00-06:00",
-     "spots": 4,
+     "spots": 3,
      "price": null,
      "holes": null
     },
@@ -2706,13 +2627,7 @@
     },
     {
      "when": "2026-12-05T10:54:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-05T11:21:00-06:00",
-     "spots": 4,
+     "spots": 3,
      "price": null,
      "holes": null
     },
@@ -3390,28 +3305,16 @@
    "errors": [],
    "times": [
     {
-     "when": "2026-12-02T09:22:00-06:00",
-     "spots": 2,
-     "price": 25,
-     "holes": 9
-    },
-    {
-     "when": "2026-12-02T09:30:00-06:00",
-     "spots": 2,
-     "price": 25,
-     "holes": 9
-    },
-    {
-     "when": "2026-12-02T09:37:00-06:00",
+     "when": "2026-12-02T13:07:00-06:00",
      "spots": 4,
      "price": 25,
-     "holes": 9
+     "holes": null
     },
     {
-     "when": "2026-12-02T09:45:00-06:00",
+     "when": "2026-12-02T13:37:00-06:00",
      "spots": 2,
      "price": 25,
-     "holes": 9
+     "holes": null
     },
     {
      "when": "2026-12-02T15:22:00-06:00",
@@ -3427,18 +3330,6 @@
     },
     {
      "when": "2026-12-02T15:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T15:45:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-02T15:52:00-06:00",
      "spots": 4,
      "price": 25,
      "holes": null
@@ -3522,20 +3413,20 @@
      "holes": null
     },
     {
-     "when": "2026-12-03T11:52:00-06:00",
+     "when": "2026-12-03T11:45:00-06:00",
      "spots": 4,
      "price": 36,
      "holes": null
     },
     {
-     "when": "2026-12-03T12:45:00-06:00",
+     "when": "2026-12-03T11:52:00-06:00",
      "spots": 2,
      "price": 36,
      "holes": null
     },
     {
      "when": "2026-12-03T13:15:00-06:00",
-     "spots": 4,
+     "spots": 3,
      "price": 25,
      "holes": null
     },
@@ -3792,6 +3683,12 @@
      "holes": null
     },
     {
+     "when": "2026-12-04T12:22:00-06:00",
+     "spots": 4,
+     "price": 36,
+     "holes": null
+    },
+    {
      "when": "2026-12-04T12:30:00-06:00",
      "spots": 4,
      "price": 36,
@@ -3944,12 +3841,6 @@
     {
      "when": "2026-12-05T09:15:00-06:00",
      "spots": 2,
-     "price": 40,
-     "holes": null
-    },
-    {
-     "when": "2026-12-05T09:22:00-06:00",
-     "spots": 4,
      "price": 40,
      "holes": null
     },
@@ -4447,7 +4338,7 @@
     },
     {
      "when": "2026-12-07T08:45:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": 18
     },
@@ -4459,7 +4350,7 @@
     },
     {
      "when": "2026-12-07T08:52:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": 18
     },
@@ -4561,12 +4452,6 @@
     },
     {
      "when": "2026-12-07T11:07:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T11:15:00-06:00",
      "spots": 4,
      "price": 36,
      "holes": null
