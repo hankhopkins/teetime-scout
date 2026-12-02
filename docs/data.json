@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T02:28:23.833991-06:00",
- "generated_at_display": "Wednesday, December 2 · 2:28 AM CST",
+ "generated_at": "2026-12-02T06:57:34.945870-06:00",
+ "generated_at_display": "Wednesday, December 2 · 6:57 AM CST",
  "total_times": 815,
  "courses": [
   {
@@ -2108,6 +2108,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2164,6 +2165,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2191,7 +2193,7 @@
     },
     {
      "when": "2026-12-04T10:40:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 42.25,
      "holes": 18
     },
@@ -2460,6 +2462,12 @@
      "holes": 18
     },
     {
+     "when": "2026-12-09T11:40:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
      "when": "2026-12-09T12:00:00-06:00",
      "spots": 4,
      "price": 42.25,
@@ -2487,7 +2495,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2518,6 +2525,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -2528,6 +2536,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -3405,12 +3414,6 @@
      "holes": 9
     },
     {
-     "when": "2026-12-02T09:52:00-06:00",
-     "spots": 2,
-     "price": 25,
-     "holes": 9
-    },
-    {
      "when": "2026-12-02T15:22:00-06:00",
      "spots": 4,
      "price": 25,
@@ -3514,6 +3517,12 @@
     },
     {
      "when": "2026-12-03T10:30:00-06:00",
+     "spots": 4,
+     "price": 36,
+     "holes": null
+    },
+    {
+     "when": "2026-12-03T11:52:00-06:00",
      "spots": 4,
      "price": 36,
      "holes": null
@@ -3731,12 +3740,6 @@
     {
      "when": "2026-12-04T10:22:00-06:00",
      "spots": 2,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-04T10:37:00-06:00",
-     "spots": 4,
      "price": 36,
      "holes": null
     },
