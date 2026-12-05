@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T05:32:13.891166-06:00",
- "generated_at_display": "Saturday, December 5 · 5:32 AM CST",
- "total_times": 525,
+ "generated_at": "2026-12-05T08:02:59.115672-06:00",
+ "generated_at_display": "Saturday, December 5 · 8:02 AM CST",
+ "total_times": 514,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -80,7 +80,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -450,8 +449,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -482,7 +479,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -493,6 +489,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -1525,36 +1522,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-12-05T08:15:00-06:00",
-     "spots": 3,
-     "price": 40,
-     "holes": 18
-    },
-    {
-     "when": "2026-12-05T08:15:00-06:00",
-     "spots": 2,
-     "price": 26,
-     "holes": 9
-    },
-    {
-     "when": "2026-12-05T08:22:00-06:00",
-     "spots": 4,
-     "price": 26,
-     "holes": 9
-    },
-    {
-     "when": "2026-12-05T08:30:00-06:00",
-     "spots": 2,
-     "price": 40,
-     "holes": 18
-    },
-    {
-     "when": "2026-12-05T08:30:00-06:00",
-     "spots": 4,
-     "price": 26,
-     "holes": 9
-    },
     {
      "when": "2026-12-05T08:37:00-06:00",
      "spots": 4,
@@ -2612,18 +2579,6 @@
      "holes": null
     },
     {
-     "when": "2026-12-09T13:07:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-09T13:15:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
      "when": "2026-12-09T13:22:00-06:00",
      "spots": 4,
      "price": 25,
@@ -2823,12 +2778,6 @@
     },
     {
      "when": "2026-12-10T10:37:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-10T10:45:00-06:00",
      "spots": 4,
      "price": 36,
      "holes": null
@@ -3141,24 +3090,6 @@
     },
     {
      "when": "2026-12-11T10:37:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-11T10:45:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-11T11:00:00-06:00",
-     "spots": 2,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-11T11:07:00-06:00",
      "spots": 4,
      "price": 36,
      "holes": null
