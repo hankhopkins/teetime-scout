@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T13:05:34.129678-06:00",
- "generated_at_display": "Sunday, December 6 · 1:05 PM CST",
- "total_times": 445,
+ "generated_at": "2026-12-06T16:16:45.342770-06:00",
+ "generated_at_display": "Sunday, December 6 · 4:16 PM CST",
+ "total_times": 410,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -170,12 +170,6 @@
      "holes": 18
     },
     {
-     "when": "2026-12-07T11:10:00-06:00",
-     "spots": 4,
-     "price": 42.25,
-     "holes": 18
-    },
-    {
      "when": "2026-12-07T11:20:00-06:00",
      "spots": 4,
      "price": 42.25,
@@ -194,12 +188,6 @@
      "holes": 18
     },
     {
-     "when": "2026-12-07T12:10:00-06:00",
-     "spots": 3,
-     "price": 42.25,
-     "holes": 18
-    },
-    {
      "when": "2026-12-08T10:50:00-06:00",
      "spots": 4,
      "price": 42.25,
@@ -207,7 +195,7 @@
     },
     {
      "when": "2026-12-08T11:00:00-06:00",
-     "spots": 4,
+     "spots": 3,
      "price": 42.25,
      "holes": 18
     },
@@ -320,6 +308,12 @@
      "holes": 18
     },
     {
+     "when": "2026-12-12T10:40:00-06:00",
+     "spots": 4,
+     "price": 46.84,
+     "holes": 18
+    },
+    {
      "when": "2026-12-12T10:50:00-06:00",
      "spots": 4,
      "price": 46.84,
@@ -327,7 +321,7 @@
     },
     {
      "when": "2026-12-12T11:00:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 46.84,
      "holes": 18
     },
@@ -447,6 +441,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -488,36 +483,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-12-06T13:36:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T13:45:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T13:54:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:03:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:12:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
     {
      "when": "2026-12-07T09:15:00-06:00",
      "spots": 4,
@@ -999,18 +964,6 @@
      "holes": null
     },
     {
-     "when": "2026-12-11T11:48:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-11T11:57:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
      "when": "2026-12-12T09:42:00-06:00",
      "spots": 2,
      "price": null,
@@ -1054,12 +1007,6 @@
     },
     {
      "when": "2026-12-12T10:45:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T11:48:00-06:00",
      "spots": 4,
      "price": null,
      "holes": null
@@ -1161,12 +1108,6 @@
      "holes": null
     },
     {
-     "when": "2026-12-13T11:12:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
      "when": "2026-12-13T11:21:00-06:00",
      "spots": 4,
      "price": null,
@@ -1215,120 +1156,6 @@
    "note": null,
    "errors": [],
    "times": [
-    {
-     "when": "2026-12-06T13:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T13:45:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T13:52:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:00:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:15:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:22:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:30:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:45:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T14:52:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:00:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:07:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:15:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:22:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:30:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:45:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-06T15:52:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T08:45:00-06:00",
-     "spots": 2,
-     "price": 36,
-     "holes": 18
-    },
     {
      "when": "2026-12-07T08:45:00-06:00",
      "spots": 4,
@@ -1428,12 +1255,6 @@
     {
      "when": "2026-12-07T11:37:00-06:00",
      "spots": 2,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T11:45:00-06:00",
-     "spots": 4,
      "price": 36,
      "holes": null
     },
@@ -1607,13 +1428,7 @@
     },
     {
      "when": "2026-12-07T15:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T15:45:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 25,
      "holes": null
     },
@@ -1679,7 +1494,7 @@
     },
     {
      "when": "2026-12-08T10:30:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": null
     },
@@ -1900,33 +1715,9 @@
      "holes": null
     },
     {
-     "when": "2026-12-09T09:15:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
      "when": "2026-12-09T09:22:00-06:00",
      "spots": 4,
      "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-09T09:30:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-09T10:45:00-06:00",
-     "spots": 2,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-09T13:30:00-06:00",
-     "spots": 2,
-     "price": 25,
      "holes": null
     },
     {
