@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T22:04:51.948384-06:00",
- "generated_at_display": "Sunday, December 6 · 10:04 PM CST",
- "total_times": 400,
+ "generated_at": "2026-12-07T06:41:13.188863-06:00",
+ "generated_at_display": "Monday, December 7 · 6:41 AM CST",
+ "total_times": 464,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -9,14 +9,14 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-06&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-07&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-08&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-09&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-10&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-11&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-12&starting_tee=1",
-    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-13&starting_tee=1"
+    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-13&starting_tee=1",
+    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-14&starting_tee=1"
    ],
    "times": []
   },
@@ -26,7 +26,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-06-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-07-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-08-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-09-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
@@ -34,7 +33,8 @@
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-11-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-12-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-13-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-14-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits"
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-14-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-15-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits"
    ],
    "times": []
   },
@@ -44,7 +44,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-06-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-07-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-08-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-09-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
@@ -52,7 +51,8 @@
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-11-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-12-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-13-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-14-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits"
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-14-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-15-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits"
    ],
    "times": []
   },
@@ -80,6 +80,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -126,6 +127,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -183,13 +185,19 @@
     },
     {
      "when": "2026-12-07T12:00:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 42.25,
      "holes": 18
     },
     {
      "when": "2026-12-07T12:10:00-06:00",
      "spots": 3,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-08T10:40:00-06:00",
+     "spots": 4,
      "price": 42.25,
      "holes": 18
     },
@@ -225,7 +233,7 @@
     },
     {
      "when": "2026-12-08T12:10:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 42.25,
      "holes": 18
     },
@@ -408,6 +416,84 @@
      "spots": 4,
      "price": 46.84,
      "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:00:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:10:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:20:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:30:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:40:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T10:50:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T11:00:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T11:10:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T11:20:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T11:30:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T12:00:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T12:10:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T12:20:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
     }
    ]
   },
@@ -425,7 +511,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -593,30 +678,6 @@
     },
     {
      "when": "2026-12-07T12:42:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T12:51:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T13:00:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T13:09:00-06:00",
-     "spots": 4,
-     "price": null,
-     "holes": null
-    },
-    {
-     "when": "2026-12-07T13:18:00-06:00",
      "spots": 4,
      "price": null,
      "holes": null
@@ -1235,12 +1296,6 @@
      "holes": null
     },
     {
-     "when": "2026-12-07T11:37:00-06:00",
-     "spots": 2,
-     "price": 36,
-     "holes": null
-    },
-    {
      "when": "2026-12-07T12:07:00-06:00",
      "spots": 4,
      "price": 36,
@@ -1463,20 +1518,8 @@
      "holes": null
     },
     {
-     "when": "2026-12-08T11:37:00-06:00",
-     "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
      "when": "2026-12-08T11:45:00-06:00",
      "spots": 4,
-     "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-08T11:52:00-06:00",
-     "spots": 2,
      "price": 36,
      "holes": null
     },
@@ -1656,7 +1699,7 @@
     },
     {
      "when": "2026-12-09T08:52:00-06:00",
-     "spots": 2,
+     "spots": 4,
      "price": 36,
      "holes": 18
     },
@@ -1682,6 +1725,12 @@
      "when": "2026-12-09T09:22:00-06:00",
      "spots": 4,
      "price": 36,
+     "holes": null
+    },
+    {
+     "when": "2026-12-09T13:15:00-06:00",
+     "spots": 4,
+     "price": 25,
      "holes": null
     },
     {
@@ -1722,7 +1771,7 @@
     },
     {
      "when": "2026-12-09T14:30:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 25,
      "holes": null
     },
@@ -1794,7 +1843,7 @@
     },
     {
      "when": "2026-12-10T08:52:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": 18
     },
@@ -2160,7 +2209,7 @@
     },
     {
      "when": "2026-12-11T11:37:00-06:00",
-     "spots": 4,
+     "spots": 2,
      "price": 36,
      "holes": null
     },
@@ -2628,6 +2677,342 @@
     },
     {
      "when": "2026-12-12T15:52:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T08:52:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-13T08:52:00-06:00",
+     "spots": 4,
+     "price": 26,
+     "holes": 9
+    },
+    {
+     "when": "2026-12-13T09:00:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:07:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:15:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:22:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:30:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:37:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:45:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T09:52:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:00:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:07:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:15:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:22:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:30:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:37:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T10:45:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:00:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:07:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:15:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:22:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:30:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:37:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:45:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T11:52:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:00:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:07:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:15:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:22:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:30:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:37:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T12:45:00-06:00",
+     "spots": 4,
+     "price": 40,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:00:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:07:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:15:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:22:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:30:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:37:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:45:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T13:52:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:00:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:07:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:15:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:22:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:30:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:37:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:45:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T14:52:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:00:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:07:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:15:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:22:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:30:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:37:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:45:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-13T15:52:00-06:00",
      "spots": 4,
      "price": 25,
      "holes": null
