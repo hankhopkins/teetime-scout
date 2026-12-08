@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T00:26:13.232294-06:00",
- "generated_at_display": "Tuesday, December 8 · 12:26 AM CST",
- "total_times": 316,
+ "generated_at": "2026-12-08T02:03:47.386081-06:00",
+ "generated_at_display": "Tuesday, December 8 · 2:03 AM CST",
+ "total_times": 315,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -70,7 +70,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -91,6 +90,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -544,7 +544,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -975,12 +974,6 @@
      "when": "2026-12-08T12:22:00-06:00",
      "spots": 3,
      "price": 36,
-     "holes": null
-    },
-    {
-     "when": "2026-12-08T13:00:00-06:00",
-     "spots": 2,
-     "price": 25,
      "holes": null
     },
     {
