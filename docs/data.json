@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T02:10:32.571859-06:00",
- "generated_at_display": "Thursday, December 10 · 2:10 AM CST",
- "total_times": 242,
+ "generated_at": "2026-12-10T05:04:54.535404-06:00",
+ "generated_at_display": "Thursday, December 10 · 5:04 AM CST",
+ "total_times": 243,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -503,8 +503,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -1138,6 +1136,12 @@
      "spots": 2,
      "price": 25,
      "holes": 9
+    },
+    {
+     "when": "2026-12-11T14:45:00-06:00",
+     "spots": 4,
+     "price": 25,
+     "holes": null
     },
     {
      "when": "2026-12-11T15:00:00-06:00",
