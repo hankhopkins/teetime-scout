@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T03:41:01.194973-06:00",
- "generated_at_display": "Friday, December 11 · 3:41 AM CST",
- "total_times": 183,
+ "generated_at": "2026-12-11T05:59:23.172738-06:00",
+ "generated_at_display": "Friday, December 11 · 5:59 AM CST",
+ "total_times": 184,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -563,7 +563,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -842,6 +841,12 @@
      "when": "2026-12-11T15:52:00-06:00",
      "spots": 4,
      "price": 25,
+     "holes": null
+    },
+    {
+     "when": "2026-12-12T09:37:00-06:00",
+     "spots": 2,
+     "price": 40,
      "holes": null
     },
     {
