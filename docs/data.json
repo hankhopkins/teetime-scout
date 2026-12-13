@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T14:32:29.879400-06:00",
- "generated_at_display": "Saturday, December 12 · 2:32 PM CST",
- "total_times": 84,
+ "generated_at": "2026-12-12T20:34:23.041891-06:00",
+ "generated_at_display": "Saturday, December 12 · 8:34 PM CST",
+ "total_times": 79,
  "courses": [
   {
    "name": "Inver Wood Championship",
@@ -90,7 +90,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -189,15 +188,15 @@
      "holes": 18
     },
     {
-     "when": "2026-12-13T12:00:00-06:00",
+     "when": "2026-12-13T12:10:00-06:00",
      "spots": 4,
      "price": 46.84,
      "holes": 18
     },
     {
-     "when": "2026-12-13T12:10:00-06:00",
+     "when": "2026-12-14T10:20:00-06:00",
      "spots": 4,
-     "price": 46.84,
+     "price": 42.25,
      "holes": 18
     },
     {
@@ -250,6 +249,18 @@
     },
     {
      "when": "2026-12-14T12:10:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-14T12:20:00-06:00",
+     "spots": 4,
+     "price": 42.25,
+     "holes": 18
+    },
+    {
+     "when": "2026-12-15T10:00:00-06:00",
      "spots": 4,
      "price": 42.25,
      "holes": 18
@@ -513,6 +524,12 @@
      "holes": 18
     },
     {
+     "when": "2026-12-19T11:40:00-06:00",
+     "spots": 4,
+     "price": 46.84,
+     "holes": 18
+    },
+    {
      "when": "2026-12-19T12:00:00-06:00",
      "spots": 4,
      "price": 46.84,
@@ -550,7 +567,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -581,7 +597,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -643,7 +658,7 @@
     },
     {
      "when": "2026-12-13T11:21:00-06:00",
-     "spots": 2,
+     "spots": 4,
      "price": null,
      "holes": null
     },
@@ -689,56 +704,7 @@
    "link_only": false,
    "note": null,
    "errors": [],
-   "times": [
-    {
-     "when": "2026-12-12T15:00:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:07:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:15:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:22:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:30:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:37:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:45:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    },
-    {
-     "when": "2026-12-12T15:52:00-06:00",
-     "spots": 4,
-     "price": 25,
-     "holes": null
-    }
-   ]
+   "times": []
   },
   {
    "name": "Emerald Greens — Gold",
