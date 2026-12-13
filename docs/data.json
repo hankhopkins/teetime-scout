@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T01:58:39.253067-06:00",
- "generated_at_display": "Sunday, December 13 · 1:58 AM CST",
+ "generated_at": "2026-12-13T03:57:38.756362-06:00",
+ "generated_at_display": "Sunday, December 13 · 3:57 AM CST",
  "total_times": 58,
  "courses": [
   {
@@ -160,7 +160,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -191,6 +190,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -601,7 +601,9 @@
    "booking_url": "https://foreupsoftware.com/index.php/booking/22244/10216#teetimes",
    "link_only": false,
    "note": "9-hole par-3 course",
-   "errors": [],
+   "errors": [
+    "ForeUp request failed: 502 Server Error: Bad Gateway for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-13-2026&holes=all&players=0&schedule_id=10216&schedule_ids%5B%5D=10216&specials_only=0&api_key=no_limits"
+   ],
    "times": []
   },
   {
