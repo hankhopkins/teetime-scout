@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T05:04:37.118320-06:00",
- "generated_at_display": "Friday, December 18 · 5:04 AM CST",
+ "generated_at": "2026-12-18T10:38:57.045526-06:00",
+ "generated_at_display": "Friday, December 18 · 10:38 AM CST",
  "total_times": 0,
  "courses": [
   {
@@ -70,7 +70,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -194,7 +193,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
