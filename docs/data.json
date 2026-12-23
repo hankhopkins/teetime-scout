@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T06:03:44.427382-06:00",
- "generated_at_display": "Wednesday, December 23 · 6:03 AM CST",
+ "generated_at": "2026-12-23T11:52:54.940677-06:00",
+ "generated_at_display": "Wednesday, December 23 · 11:52 AM CST",
  "total_times": 0,
  "courses": [
   {
@@ -70,7 +70,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -81,6 +80,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -191,7 +191,6 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -278,7 +277,7 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "Chronogolf v2 HTTP 403: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-"
+    "Chronogolf course UUID not discovered — run probe.py; if the club page lists no courses it may not sell tee times online."
    ],
    "times": []
   },
@@ -298,7 +297,7 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "Chronogolf v2 HTTP 403: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-"
+    "Chronogolf course UUID not discovered — run probe.py; if the club page lists no courses it may not sell tee times online."
    ],
    "times": []
   },
@@ -308,7 +307,7 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "Chronogolf v2 HTTP 403: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]>    <html class=\"no-"
+    "Chronogolf course UUID not discovered — run probe.py; if the club page lists no courses it may not sell tee times online."
    ],
    "times": []
   },
