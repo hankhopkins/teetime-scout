@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T03:51:09.249585-06:00",
- "generated_at_display": "Thursday, December 24 · 3:51 AM CST",
+ "generated_at": "2026-12-24T06:07:51.798771-06:00",
+ "generated_at_display": "Thursday, December 24 · 6:07 AM CST",
  "total_times": 0,
  "courses": [
   {
@@ -160,6 +160,8 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
