@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T21:32:50.376642-06:00",
- "generated_at_display": "Thursday, December 31 · 9:32 PM CST",
+ "generated_at": "2027-01-01T04:47:03.664048-06:00",
+ "generated_at_display": "Friday, January 1 · 4:47 AM CST",
  "total_times": 0,
  "courses": [
   {
@@ -9,14 +9,14 @@
    "link_only": false,
    "note": null,
    "errors": [
-    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2026-12-31&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-01&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-02&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-03&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-04&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-05&starting_tee=1",
     "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-06&starting_tee=1",
-    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-07&starting_tee=1"
+    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-07&starting_tee=1",
+    "Request failed: 403 Client Error: Forbidden for url: https://teewire.app/inverwood/online/application/web/api/golf-api.php?action=tee-times&calendar_id=3&date=2027-01-08&starting_tee=1"
    ],
    "times": []
   },
@@ -34,7 +34,7 @@
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-06-2027&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-07-2027&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-08-2027&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits",
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-31-2026&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits"
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-09-2027&holes=all&players=0&schedule_id=7829&schedule_ids%5B%5D=7829&specials_only=0&api_key=no_limits"
    ],
    "times": []
   },
@@ -52,7 +52,7 @@
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-06-2027&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-07-2027&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
     "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-08-2027&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits",
-    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=12-31-2026&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits"
+    "ForeUp request failed: 400 Client Error: Bad Request for url: https://foreupsoftware.com/index.php/api/booking/times?time=all&date=01-09-2027&holes=all&players=0&schedule_id=7857&schedule_ids%5B%5D=7857&specials_only=0&api_key=no_limits"
    ],
    "times": []
   },
@@ -70,6 +70,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "CPS request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "CPS request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
@@ -160,6 +161,7 @@
    "link_only": false,
    "note": null,
    "errors": [
+    "WebTrac request failed: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "WebTrac request failed: Failed to perform, curl: (7) CONNECT tunnel failed, response 407. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
    ],
    "times": []
